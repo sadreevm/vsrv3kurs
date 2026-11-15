@@ -1,4 +1,3 @@
-/* Filename: shm_write.c */
 #include <errno.h>
 #include <stdio.h>
 #include <stdlib.h>
