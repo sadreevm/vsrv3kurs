@@ -4,7 +4,7 @@ int main() {
   // int test = 5;
   // int *wPtr = &test;
 
-  int *wPtr;
+  int* wPtr;
 
   if (wPtr != NULL) {
     printf("Value pointed by wild pointer is :%d\n", *wPtr);

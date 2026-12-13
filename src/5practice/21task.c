@@ -8,8 +8,8 @@
 // - out_odd_count: указатель, куда запишем количество нечетных чисел
 // - out_div_count: указатель, куда запишем количество чисел, делящихся на
 // divisor
-void count_numbers(int *arr, int size, int divisor, int *out_odd_count,
-                   int *out_div_count) {
+void count_numbers(int* arr, int size, int divisor, int* out_odd_count,
+                   int* out_div_count) {
   *out_odd_count = 0;
   *out_div_count = 0;
 

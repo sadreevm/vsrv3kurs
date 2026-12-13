@@ -20,7 +20,7 @@ int main() {
 
   alarm(10);
 
-  char *result = fgets(buffer, sizeof(buffer), stdin);
+  char* result = fgets(buffer, sizeof(buffer), stdin);
 
   alarm(0);
 

@@ -6,14 +6,14 @@ int main() {
   int Rows = 3;
   int Cols = 4;
 
-  int **matrix = (int **)malloc(Rows * sizeof(int *));
+  int** matrix = (int**)malloc(Rows * sizeof(int*));
   if (matrix == NULL) {
     printf("error of memory allocation for rows\n");
     return 1;
   }
 
   for (int i = 0; i < Rows; i++) {
-    matrix[i] = (int *)malloc(Cols * sizeof(int));
+    matrix[i] = (int*)malloc(Cols * sizeof(int));
     if (matrix[i] == NULL) {
       printf("error of memory allocation for elements of row %d\n", i);
       return 1;
@@ -41,11 +41,12 @@ int main() {
   for (int i = 0; i < Rows; i++) {
     for (int j = 0; j < Cols; j++) {
       printf("%-10d %-10d %-10d %-18p\n", i, j, matrix[i][j],
-             (void *)&matrix[i][j]);
+             (void*)&matrix[i][j]);
     }
-    printf("------------------------------------------------------------ (End "
-           "of row %d)\n",
-           i);
+    printf(
+        "------------------------------------------------------------ (End "
+        "of row %d)\n",
+        i);
   }
 
   for (int i = 0; i < Rows; i++) {
